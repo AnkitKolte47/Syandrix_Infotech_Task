@@ -1,0 +1,4 @@
+kafka-python
+pyspark
+dbt-core
+great-expectations
